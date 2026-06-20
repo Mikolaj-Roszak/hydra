@@ -18,7 +18,7 @@
     "@openapitools/openapi-generator-cli": "2.30.2"
   },
   "devDependencies": {
-    "cypress": "9.7.0",
+    "cypress": "15.17.0",
     "dayjs": "1.11.19",
     "doctoc": "2.3.0",
     "jsonwebtoken": "8.5.1",
